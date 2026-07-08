@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(mkdir -p \"E:/ideajava/library_mybatisplus/src/main/java/com/library/entity\")",
+      "Bash(mkdir -p \"E:/ideajava/library_mybatisplus/src/main/java/com/library/mapper\")",
+      "Bash(mkdir -p \"E:/ideajava/library_mybatisplus/src/main/java/com/library/service/impl\")",
+      "Bash(mkdir -p \"E:/ideajava/library_mybatisplus/src/main/java/com/library/controller\")",
+      "Bash(mkdir -p \"E:/ideajava/library_mybatisplus/src/main/java/com/library/config\")",
+      "Bash(pip install *)",
+      "Bash(mvn compile *)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Java/jdk-21\")",
+      "Bash(cd \"E:/ideajava/library_mybatisplus\")",
+      "Bash(mvn clean *)",
+      "Bash(mvn test *)"
+    ]
+  }
+}

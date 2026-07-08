@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.library.mapper.BorrowRecordMapper">
+
+    <resultMap id="borrowDetailMap" type="com.library.entity.BorrowDetailVo">
+        <id property="id" column="id"/>
+        <result property="readerId" column="reader_id"/>
+        <result property="readerName" column="reader_name"/>
+        <result property="bookId" column="book_id"/>
+        <result property="bookTitle" column="book_title"/>
+        <result property="borrowDate" column="borrow_date"/>
+        <result property="dueDate" column="due_date"/>
+        <result property="returnDate" column="return_date"/>
+        <result property="status" column="status"/>
+    </resultMap>
+
+    <select id="selectBorrowDetailsByReaderId" resultMap="borrowDetailMap">
+        SELECT br.id, br.reader_id, r.name AS reader_name,
+               br.book_id, b.title AS book_title,
+               br.borrow_date, br.due_date, br.return_date, br.status
+        FROM borrow_record br
+        LEFT JOIN reader r ON br.reader_id = r.id
+        LEFT JOIN book b ON br.book_id = b.id
+        WHERE br.reader_id = #{readerId}
+        ORDER BY br.borrow_date DESC
+    </select>
+
+    <select id="getBorrowCountByBook" resultType="java.util.Map">
+        SELECT b.id AS book_id, b.title AS book_title, COUNT(*) AS borrow_count
+        FROM borrow_record br
+        LEFT JOIN book b ON br.book_id = b.id
+        GROUP BY b.id, b.title
+        ORDER BY borrow_count DESC
+    </select>
+
+</mapper>

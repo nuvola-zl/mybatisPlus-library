@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.library.MybatisPlusTest" time="6.565" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="E:\ideajava\library_mybatisplus\target\test-classes;E:\ideajava\library_mybatisplus\target\classes;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-web\3.3.2\spring-boot-starter-web-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter\3.3.2\spring-boot-starter-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot\3.3.2\spring-boot-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-logging\3.3.2\spring-boot-starter-logging-3.3.2.jar;D:\mymavenrepo\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;D:\mymavenrepo\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;D:\mymavenrepo\org\apache\logging\log4j\log4j-to-slf4j\2.23.1\log4j-to-slf4j-2.23.1.jar;D:\mymavenrepo\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;D:\mymavenrepo\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;D:\mymavenrepo\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;D:\mymavenrepo\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-json\3.3.2\spring-boot-starter-json-3.3.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-databind\2.17.2\jackson-databind-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-annotations\2.17.2\jackson-annotations-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-core\2.17.2\jackson-core-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.2\jackson-datatype-jdk8-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.2\jackson-datatype-jsr310-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.2\jackson-module-parameter-names-2.17.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-tomcat\3.3.2\spring-boot-starter-tomcat-3.3.2.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-core\10.1.26\tomcat-embed-core-10.1.26.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-el\10.1.26\tomcat-embed-el-10.1.26.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.26\tomcat-embed-websocket-10.1.26.jar;D:\mymavenrepo\org\springframework\spring-web\6.1.11\spring-web-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-beans\6.1.11\spring-beans-6.1.11.jar;D:\mymavenrepo\io\micrometer\micrometer-observation\1.13.2\micrometer-observation-1.13.2.jar;D:\mymavenrepo\io\micrometer\micrometer-commons\1.13.2\micrometer-commons-1.13.2.jar;D:\mymavenrepo\org\springframework\spring-webmvc\6.1.11\spring-webmvc-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-aop\6.1.11\spring-aop-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-context\6.1.11\spring-context-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-expression\6.1.11\spring-expression-6.1.11.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.5\mybatis-plus-spring-boot3-starter-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus\3.5.5\mybatis-plus-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-core\3.5.5\mybatis-plus-core-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-annotation\3.5.5\mybatis-plus-annotation-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-extension\3.5.5\mybatis-plus-extension-3.5.5.jar;D:\mymavenrepo\org\mybatis\mybatis\3.5.15\mybatis-3.5.15.jar;D:\mymavenrepo\com\github\jsqlparser\jsqlparser\4.6\jsqlparser-4.6.jar;D:\mymavenrepo\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.5\mybatis-plus-spring-boot-autoconfigure-3.5.5.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-autoconfigure\3.3.2\spring-boot-autoconfigure-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-jdbc\3.3.2\spring-boot-starter-jdbc-3.3.2.jar;D:\mymavenrepo\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;D:\mymavenrepo\org\springframework\spring-jdbc\6.1.11\spring-jdbc-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-tx\6.1.11\spring-tx-6.1.11.jar;D:\mymavenrepo\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;D:\mymavenrepo\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-test\3.3.2\spring-boot-starter-test-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-test\3.3.2\spring-boot-test-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-test-autoconfigure\3.3.2\spring-boot-test-autoconfigure-3.3.2.jar;D:\mymavenrepo\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;D:\mymavenrepo\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;D:\mymavenrepo\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;D:\mymavenrepo\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;D:\mymavenrepo\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;D:\mymavenrepo\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;D:\mymavenrepo\org\ow2\asm\asm\9.6\asm-9.6.jar;D:\mymavenrepo\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;D:\mymavenrepo\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;D:\mymavenrepo\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;D:\mymavenrepo\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;D:\mymavenrepo\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;D:\mymavenrepo\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;D:\mymavenrepo\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;D:\mymavenrepo\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;D:\mymavenrepo\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;D:\mymavenrepo\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\mymavenrepo\org\springframework\spring-core\6.1.11\spring-core-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-jcl\6.1.11\spring-jcl-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-test\6.1.11\spring-test-6.1.11.jar;D:\mymavenrepo\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="GMT+08:00"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\张林\AppData\Local\Temp\surefire11979439032043120993\surefirebooter-20260708154314634_3.jar C:\Users\张林\AppData\Local\Temp\surefire11979439032043120993 2026-07-08T15-43-14_464-jvmRun1 surefire-20260708154314634_1tmp surefire_0-20260708154314634_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\ideajava\library_mybatisplus\target\test-classes;E:\ideajava\library_mybatisplus\target\classes;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-web\3.3.2\spring-boot-starter-web-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter\3.3.2\spring-boot-starter-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot\3.3.2\spring-boot-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-logging\3.3.2\spring-boot-starter-logging-3.3.2.jar;D:\mymavenrepo\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;D:\mymavenrepo\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;D:\mymavenrepo\org\apache\logging\log4j\log4j-to-slf4j\2.23.1\log4j-to-slf4j-2.23.1.jar;D:\mymavenrepo\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;D:\mymavenrepo\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;D:\mymavenrepo\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;D:\mymavenrepo\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-json\3.3.2\spring-boot-starter-json-3.3.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-databind\2.17.2\jackson-databind-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-annotations\2.17.2\jackson-annotations-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\core\jackson-core\2.17.2\jackson-core-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.2\jackson-datatype-jdk8-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.2\jackson-datatype-jsr310-2.17.2.jar;D:\mymavenrepo\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.2\jackson-module-parameter-names-2.17.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-tomcat\3.3.2\spring-boot-starter-tomcat-3.3.2.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-core\10.1.26\tomcat-embed-core-10.1.26.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-el\10.1.26\tomcat-embed-el-10.1.26.jar;D:\mymavenrepo\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.26\tomcat-embed-websocket-10.1.26.jar;D:\mymavenrepo\org\springframework\spring-web\6.1.11\spring-web-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-beans\6.1.11\spring-beans-6.1.11.jar;D:\mymavenrepo\io\micrometer\micrometer-observation\1.13.2\micrometer-observation-1.13.2.jar;D:\mymavenrepo\io\micrometer\micrometer-commons\1.13.2\micrometer-commons-1.13.2.jar;D:\mymavenrepo\org\springframework\spring-webmvc\6.1.11\spring-webmvc-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-aop\6.1.11\spring-aop-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-context\6.1.11\spring-context-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-expression\6.1.11\spring-expression-6.1.11.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.5\mybatis-plus-spring-boot3-starter-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus\3.5.5\mybatis-plus-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-core\3.5.5\mybatis-plus-core-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-annotation\3.5.5\mybatis-plus-annotation-3.5.5.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-extension\3.5.5\mybatis-plus-extension-3.5.5.jar;D:\mymavenrepo\org\mybatis\mybatis\3.5.15\mybatis-3.5.15.jar;D:\mymavenrepo\com\github\jsqlparser\jsqlparser\4.6\jsqlparser-4.6.jar;D:\mymavenrepo\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar;D:\mymavenrepo\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.5\mybatis-plus-spring-boot-autoconfigure-3.5.5.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-autoconfigure\3.3.2\spring-boot-autoconfigure-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-jdbc\3.3.2\spring-boot-starter-jdbc-3.3.2.jar;D:\mymavenrepo\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;D:\mymavenrepo\org\springframework\spring-jdbc\6.1.11\spring-jdbc-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-tx\6.1.11\spring-tx-6.1.11.jar;D:\mymavenrepo\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;D:\mymavenrepo\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-starter-test\3.3.2\spring-boot-starter-test-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-test\3.3.2\spring-boot-test-3.3.2.jar;D:\mymavenrepo\org\springframework\boot\spring-boot-test-autoconfigure\3.3.2\spring-boot-test-autoconfigure-3.3.2.jar;D:\mymavenrepo\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;D:\mymavenrepo\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;D:\mymavenrepo\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;D:\mymavenrepo\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;D:\mymavenrepo\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;D:\mymavenrepo\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;D:\mymavenrepo\org\ow2\asm\asm\9.6\asm-9.6.jar;D:\mymavenrepo\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;D:\mymavenrepo\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;D:\mymavenrepo\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;D:\mymavenrepo\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;D:\mymavenrepo\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;D:\mymavenrepo\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;D:\mymavenrepo\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;D:\mymavenrepo\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;D:\mymavenrepo\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;D:\mymavenrepo\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;D:\mymavenrepo\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\mymavenrepo\org\springframework\spring-core\6.1.11\spring-core-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-jcl\6.1.11\spring-jcl-6.1.11.jar;D:\mymavenrepo\org\springframework\spring-test\6.1.11\spring-test-6.1.11.jar;D:\mymavenrepo\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\张林"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-10-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\ideajava\library_mybatisplus"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\张林\AppData\Local\Temp\surefire11979439032043120993\surefirebooter-20260708154314634_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.5+9-LTS-239"/>
+    <property name="user.name" value="张林"/>
+    <property name="stdout.encoding" value="GBK"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="D:\mymavenrepo"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\张林\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.5"/>
+    <property name="user.dir" value="E:\ideajava\library_mybatisplus"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="32696"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\张林\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\张林\bin;D:\caozuoxitongyuanli\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0;C:\windows\System32\OpenSSH;C:\Program Files\HP\HP One Agent;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit;C:\Program Files\Git\cmd;D:\download\1\apache-maven-3.8.8\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\nodejs;E:\微信web开发者工具\dll;C:\Program Files\RabbitMQ Server\rabbitmq_server-4.3.0\sbin;C:\Users\张林\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\张林\AppData\Local\Programs\Python\Python312;C:\Users\张林\AppData\Local\Programs\Python\Launcher;C:\Users\张林\AppData\Local\Microsoft\WindowsApps;C:\Users\张林\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\张林\AppData\Local\Programs\Microsoft VS Code Insiders\bin;C:\Users\张林\AppData\Roaming\npm;C:\Users\张林\AppData\Local\Programs\Ollama;C:\Program Files\cpolar;D:\download\1\PyCharm 2026.1.1\bin;C:\Users\张林\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="GBK"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.5+9-LTS-239"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testConnection" classname="com.library.MybatisPlusTest" time="1.244">
+    <system-out><![CDATA[15:43:16.452 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.library.MybatisPlusTest]: MybatisPlusTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:43:16.665 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.library.LibraryApplication for test class com.library.MybatisPlusTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2026-07-08T15:43:17.323+08:00  INFO 32696 --- [           main] com.library.MybatisPlusTest              : Starting MybatisPlusTest using Java 21.0.5 with PID 32696 (started by 张林 in E:\ideajava\library_mybatisplus)
+2026-07-08T15:43:17.326+08:00  INFO 32696 --- [           main] com.library.MybatisPlusTest              : No active profile set, falling back to 1 default profile: "default"
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:16 workerId:15
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.5 
+2026-07-08T15:43:20.680+08:00  INFO 32696 --- [           main] com.library.MybatisPlusTest              : Started MybatisPlusTest in 3.803 seconds (process running for 5.572)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5866731] was not registered for synchronization because synchronization is not active
+2026-07-08T15:43:20.802+08:00  INFO 32696 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-08T15:43:21.607+08:00  INFO 32696 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5
+2026-07-08T15:43:21.614+08:00  INFO 32696 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+JDBC Connection [HikariProxyConnection@545707113 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0
+==> Parameters: 
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 活着, 余华, 作家出版社, 35.00, 文学, 6, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, MySQL必知必会, Ben Forta, 人民邮电出版社, 49.00, 计算机, 0, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5866731]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@55638165] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1336483163 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,name,phone,email,register_date,is_deleted,create_time,update_time FROM reader WHERE is_deleted=0
+==> Parameters: 
+<==    Columns: id, name, phone, email, register_date, is_deleted, create_time, update_time
+<==        Row: 1, 张三, 13800138001, zhangsan@example.com, 2024-01-10, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, 李四, 13800138002, lisi@example.com, 2024-02-15, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 王芳, 13800138003, wangfang@example.com, 2024-03-20, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 赵磊, 13800138004, zhaolei@example.com, 2024-04-25, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 陈婷, 13800138005, chenting@example.com, 2024-05-30, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, 刘洋, 13800138006, liuyang@example.com, 2024-06-01, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@55638165]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d7f2f0a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1423900009 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,reader_id,book_id,borrow_date,due_date,return_date,status,create_time,update_time FROM borrow_record
+==> Parameters: 
+<==    Columns: id, reader_id, book_id, borrow_date, due_date, return_date, status, create_time, update_time
+<==        Row: 1, 1, 1, 2024-10-01, 2024-10-15, 2024-10-14, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, 1, 2, 2024-10-20, 2024-11-03, null, BORROWED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 1, 3, 2024-09-01, 2024-09-15, 2024-09-10, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 2, 4, 2024-09-15, 2024-09-29, 2024-09-28, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 2, 5, 2024-10-25, 2024-11-08, null, BORROWED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, 2, 1, 2024-08-01, 2024-08-15, 2024-08-10, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 7, 3, 6, 2024-10-05, 2024-10-19, null, OVERDUE, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 8, 3, 2, 2024-09-10, 2024-09-24, 2024-09-20, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 9, 3, 3, 2024-10-15, 2024-10-29, null, BORROWED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 10, 4, 4, 2024-10-08, 2024-10-22, 2024-10-21, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 11, 4, 5, 2024-09-20, 2024-10-04, 2024-10-03, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 12, 4, 1, 2024-10-18, 2024-11-01, null, BORROWED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 13, 5, 2, 2024-09-25, 2024-10-09, null, OVERDUE, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 14, 5, 3, 2024-10-12, 2024-10-26, 2024-10-25, RETURNED, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 14
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d7f2f0a]
+图书数量: 6
+读者数量: 6
+借阅记录数量: 14
+]]></system-out>
+  </testcase>
+  <testcase name="testBaseMapperCRUD" classname="com.library.MybatisPlusTest" time="0.149">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@618f627b] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1684265526 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: INSERT INTO book ( title, author, price, stock, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ? )
+==> Parameters: 测试图书(String), 测试作者(String), 99.99(BigDecimal), 10(Integer), 2026-07-08T15:43:21.984580300(LocalDateTime), 2026-07-08T15:43:21.988828(LocalDateTime)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@618f627b]
+插入图书ID: 7
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@782e6b40] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@996477006 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE id=? AND is_deleted=0
+==> Parameters: 7(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 7, 测试图书, 测试作者, null, 99.99, null, 10, 0, 2026-07-08 15:43:22, 2026-07-08 15:43:22
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@782e6b40]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@517fbf62] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1495453683 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET title=?, author=?, price=?, stock=?, create_time=?, update_time=? WHERE id=? AND is_deleted=0
+==> Parameters: 更新后的测试图书(String), 测试作者(String), 99.99(BigDecimal), 10(Integer), 2026-07-08T15:43:22(LocalDateTime), 2026-07-08T15:43:22(LocalDateTime), 7(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@517fbf62]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@298e002d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@571585615 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET is_deleted=1 WHERE id=? AND is_deleted=0
+==> Parameters: 7(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@298e002d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15f519f7] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1244881783 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE id=? AND is_deleted=0
+==> Parameters: 7(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15f519f7]
+逻辑删除后 selectById 返回 null，验证通过
+]]></system-out>
+  </testcase>
+  <testcase name="testMultiTableQuery" classname="com.library.MybatisPlusTest" time="0.034">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@604c7e9b] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@433224743 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT br.id, br.reader_id, r.name AS reader_name, br.book_id, b.title AS book_title, br.borrow_date, br.due_date, br.return_date, br.status FROM borrow_record br LEFT JOIN reader r ON br.reader_id = r.id LEFT JOIN book b ON br.book_id = b.id WHERE br.reader_id = ? ORDER BY br.borrow_date DESC
+==> Parameters: 1(Long)
+<==    Columns: id, reader_id, reader_name, book_id, book_title, borrow_date, due_date, return_date, status
+<==        Row: 2, 1, 张三, 2, Python编程从入门到实践, 2024-10-20, 2024-11-03, null, BORROWED
+<==        Row: 1, 1, 张三, 1, 深入理解Java虚拟机, 2024-10-01, 2024-10-15, 2024-10-14, RETURNED
+<==        Row: 3, 1, 张三, 3, 三体：黑暗森林, 2024-09-01, 2024-09-15, 2024-09-10, RETURNED
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@604c7e9b]
+=== 张三的借阅记录 ===
+Python编程从入门到实践 | 借阅:2024-10-20 | 应还:2024-11-03 | 状态:BORROWED
+深入理解Java虚拟机 | 借阅:2024-10-01 | 应还:2024-10-15 | 状态:RETURNED
+三体：黑暗森林 | 借阅:2024-09-01 | 应还:2024-09-15 | 状态:RETURNED
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@a0d875d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1765747849 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT b.id AS book_id, b.title AS book_title, COUNT(*) AS borrow_count FROM borrow_record br LEFT JOIN book b ON br.book_id = b.id GROUP BY b.id, b.title ORDER BY borrow_count DESC
+==> Parameters: 
+<==    Columns: book_id, book_title, borrow_count
+<==        Row: 1, 深入理解Java虚拟机, 3
+<==        Row: 2, Python编程从入门到实践, 3
+<==        Row: 3, 三体：黑暗森林, 3
+<==        Row: 4, 活着, 2
+<==        Row: 5, 百年孤独, 2
+<==        Row: 6, MySQL必知必会, 1
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@a0d875d]
+=== 图书借阅次数统计 ===
+图书ID: 1, 书名: 深入理解Java虚拟机, 借阅次数: 3
+图书ID: 2, 书名: Python编程从入门到实践, 借阅次数: 3
+图书ID: 3, 书名: 三体：黑暗森林, 借阅次数: 3
+图书ID: 4, 书名: 活着, 借阅次数: 2
+图书ID: 5, 书名: 百年孤独, 借阅次数: 2
+图书ID: 6, 书名: MySQL必知必会, 借阅次数: 1
+]]></system-out>
+  </testcase>
+  <testcase name="testLogicDelete" classname="com.library.MybatisPlusTest" time="0.017">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38054d01] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@684619244 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0
+==> Parameters: 
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 活着, 余华, 作家出版社, 35.00, 文学, 6, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, MySQL必知必会, Ben Forta, 人民邮电出版社, 49.00, 计算机, 0, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38054d01]
+=== selectList 查询（自动过滤逻辑删除）===
+1 - 深入理解Java虚拟机
+2 - Python编程从入门到实践
+3 - 三体：黑暗森林
+4 - 活着
+5 - 百年孤独
+6 - MySQL必知必会
+逻辑删除过滤验证通过
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteZeroStockBooks" classname="com.library.MybatisPlusTest" time="0.068">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@72a3462f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1632979819 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (stock = ?)
+==> Parameters: 0(Integer)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 6, MySQL必知必会, Ben Forta, 人民邮电出版社, 49.00, 计算机, 0, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@72a3462f]
+=== 库存为0的图书 ===
+MySQL必知必会 - 库存:0
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42b4df5a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@108760389 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET is_deleted=1 WHERE is_deleted=0 AND (stock = ?)
+==> Parameters: 0(Integer)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42b4df5a]
+删除了 1 本库存为0的图书（逻辑删除）
+]]></system-out>
+  </testcase>
+  <testcase name="testLambdaQueryWrapper" classname="com.library.MybatisPlusTest" time="0.038">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@393ae7a0] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1664248378 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (price BETWEEN ? AND ?)
+==> Parameters: 40(BigDecimal), 90(BigDecimal)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 4
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@393ae7a0]
+=== LambdaQuery: 价格40-90元 ===
+深入理解Java虚拟机 - 89.00
+Python编程从入门到实践 - 79.00
+三体：黑暗森林 - 45.00
+百年孤独 - 55.00
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1533338c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1125514779 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (stock > ?)
+==> Parameters: 0(Integer)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 活着, 余华, 作家出版社, 35.00, 文学, 6, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 5
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1533338c]
+=== LambdaQuery: 库存>0的图书 ===
+深入理解Java虚拟机 - 库存:5
+Python编程从入门到实践 - 库存:3
+三体：黑暗森林 - 库存:4
+活着 - 库存:6
+百年孤独 - 库存:2
+]]></system-out>
+  </testcase>
+  <testcase name="testQueryWrapper" classname="com.library.MybatisPlusTest" time="0.055">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35e75f7a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1333508319 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (price BETWEEN ? AND ?)
+==> Parameters: 50(Integer), 100(Integer)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35e75f7a]
+=== 价格在50-100元之间的图书 ===
+深入理解Java虚拟机 - 89.00
+Python编程从入门到实践 - 79.00
+百年孤独 - 55.00
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a5b7394] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@217123986 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (title LIKE ? AND category = ?)
+==> Parameters: %Java%(String), 计算机(String)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a5b7394]
+=== 书名含Java且分类为计算机 ===
+深入理解Java虚拟机 - 计算机
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@580ffea] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@26338900 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,name,phone,email,register_date,is_deleted,create_time,update_time FROM reader WHERE is_deleted=0 AND (register_date >= ?)
+==> Parameters: 2024-01-01(String)
+<==    Columns: id, name, phone, email, register_date, is_deleted, create_time, update_time
+<==        Row: 1, 张三, 13800138001, zhangsan@example.com, 2024-01-10, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, 李四, 13800138002, lisi@example.com, 2024-02-15, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 王芳, 13800138003, wangfang@example.com, 2024-03-20, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 赵磊, 13800138004, zhaolei@example.com, 2024-04-25, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 陈婷, 13800138005, chenting@example.com, 2024-05-30, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, 刘洋, 13800138006, liuyang@example.com, 2024-06-01, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@580ffea]
+=== 2024-01-01后注册的读者 ===
+张三 - 2024-01-10
+李四 - 2024-02-15
+王芳 - 2024-03-20
+赵磊 - 2024-04-25
+陈婷 - 2024-05-30
+刘洋 - 2024-06-01
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6f6c8d45] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2133632760 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,name,phone,email,register_date,is_deleted,create_time,update_time FROM reader WHERE is_deleted=0 AND (email IS NOT NULL)
+==> Parameters: 
+<==    Columns: id, name, phone, email, register_date, is_deleted, create_time, update_time
+<==        Row: 1, 张三, 13800138001, zhangsan@example.com, 2024-01-10, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, 李四, 13800138002, lisi@example.com, 2024-02-15, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 王芳, 13800138003, wangfang@example.com, 2024-03-20, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 赵磊, 13800138004, zhaolei@example.com, 2024-04-25, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 陈婷, 13800138005, chenting@example.com, 2024-05-30, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 6, 刘洋, 13800138006, liuyang@example.com, 2024-06-01, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6f6c8d45]
+=== 邮箱不为空的读者 ===
+张三 - zhangsan@example.com
+李四 - lisi@example.com
+王芳 - wangfang@example.com
+赵磊 - zhaolei@example.com
+陈婷 - chenting@example.com
+刘洋 - liuyang@example.com
+]]></system-out>
+  </testcase>
+  <testcase name="testPagination" classname="com.library.MybatisPlusTest" time="0.226">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63e70bf9] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1500183343 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM book WHERE is_deleted = 0
+==> Parameters: 
+<==    Columns: total
+<==        Row: 5
+<==      Total: 1
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 LIMIT ?
+==> Parameters: 3(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63e70bf9]
+=== 分页查询（第1页，每页3条）===
+当前页: 1
+每页条数: 3
+总条数: 5
+总页数: 2
+1 - 深入理解Java虚拟机
+2 - Python编程从入门到实践
+3 - 三体：黑暗森林
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1488a861] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1140684760 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM book WHERE is_deleted = 0 AND category = ?
+==> Parameters: 计算机(String)
+<==    Columns: total
+<==        Row: 2
+<==      Total: 1
+==>  Preparing: SELECT * FROM book WHERE is_deleted = 0 AND category = ? ORDER BY id LIMIT ?
+==> Parameters: 计算机(String), 3(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1488a861]
+=== 自定义分页（分类=计算机）===
+总条数: 2
+深入理解Java虚拟机
+Python编程从入门到实践
+]]></system-out>
+  </testcase>
+  <testcase name="testServiceLayer" classname="com.library.MybatisPlusTest" time="0.074">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d96d434] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2013342140 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM book WHERE is_deleted = 0
+==> Parameters: 
+<==    Columns: total
+<==        Row: 5
+<==      Total: 1
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 LIMIT ?
+==> Parameters: 5(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 活着, 余华, 作家出版社, 35.00, 文学, 6, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 5
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d96d434]
+=== Service层分页 ===
+总条数: 5
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cbfdf5c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1300389310 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0
+==> Parameters: 
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 2, Python编程从入门到实践, Eric Matthes, 人民邮电出版社, 79.00, 计算机, 3, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 3, 三体：黑暗森林, 刘慈欣, 重庆出版社, 45.00, 科幻, 4, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 4, 活着, 余华, 作家出版社, 35.00, 文学, 6, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==        Row: 5, 百年孤独, 加西亚·马尔克斯, 上海出版公司, 55.00, 文学, 2, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 5
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cbfdf5c]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@24615687] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1482910544 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE id=? AND is_deleted=0
+==> Parameters: 1(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@24615687]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@77d0dbba] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1912609905 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET stock = stock - 1 WHERE is_deleted=0 AND (id = ?)
+==> Parameters: 1(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@77d0dbba]
+=== 减库存 ===
+操作前库存: 5, 操作结果: true
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@59f3426f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1825091071 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET stock = stock + 1 WHERE is_deleted=0 AND (id = ?)
+==> Parameters: 1(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@59f3426f]
+加库存结果: true
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@280d5a82] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@439657758 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE id=? AND is_deleted=0
+==> Parameters: 1(Long)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@280d5a82]
+]]></system-out>
+  </testcase>
+  <testcase name="testDynamicQuery" classname="com.library.MybatisPlusTest" time="0.027">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2e159116] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@220144544 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: SELECT id,title,author,publisher,price,category,stock,is_deleted,create_time,update_time FROM book WHERE is_deleted=0 AND (title LIKE ? AND category = ? AND price >= ? AND price <= ?)
+==> Parameters: %Java%(String), 计算机(String), 50.0(Double), 100.0(Double)
+<==    Columns: id, title, author, publisher, price, category, stock, is_deleted, create_time, update_time
+<==        Row: 1, 深入理解Java虚拟机, 周志明, 机械工业出版社, 89.00, 计算机, 5, 0, 2026-07-08 15:25:40, 2026-07-08 15:25:40
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2e159116]
+=== 动态查询结果 ===
+深入理解Java虚拟机 | 计算机 | 89.00
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateWrapper" classname="com.library.MybatisPlusTest" time="0.029">
+    <system-out><![CDATA[Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7e38e254] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@776916472 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE book SET price = price * 1.1 WHERE is_deleted=0 AND (category = ?)
+==> Parameters: 文学(String)
+<==    Updates: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7e38e254]
+=== 文学类图书价格上调10% ===
+更新结果: true
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6dcbbb49] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@919045066 wrapping com.mysql.cj.jdbc.ConnectionImpl@5a0f87e5] will not be managed by Spring
+==>  Preparing: UPDATE borrow_record SET status=? WHERE (status = ? AND due_date < ?)
+==> Parameters: OVERDUE(String), BORROWED(String), 2026-07-08(LocalDate)
+<==    Updates: 4
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6dcbbb49]
+=== 逾期记录更新 ===
+更新条数: true
+]]></system-out>
+  </testcase>
+</testsuite>
